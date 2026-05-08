@@ -1,0 +1,288 @@
+.root {
+    -fx-font-family: "-apple-system", "Segoe UI", sans-serif;
+    -fx-background-color: #0f172a;
+    -fx-text-fill: #f8fafc;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* Background Gradients */
+.center-content {
+    -fx-background-color: linear-gradient(to bottom, #1e293b, #0f172a);
+    -fx-background-radius: 16 16 0 0;
+}
+
+/* Empty State */
+.empty-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #f8fafc;
+}
+.empty-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #94a3b8;
+}
+
+/* Top bar styling */
+.top-bar {
+    -fx-background-color: #0f172a;
+}
+.app-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #f8fafc;
+}
+
+.search-container {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 50em;
+    -fx-padding: 0 15;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 4);
+}
+.search-icon {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 14px;
+}
+.search-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f8fafc;
+    -fx-prompt-text-fill: #94a3b8;
+    -fx-padding: 12;
+    -fx-border-color: transparent;
+}
+
+/* Action Button */
+.action-btn {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: #f8fafc;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 50em;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(59,130,246,0.4), 10, 0, 0, 4);
+}
+.action-btn:hover {
+    -fx-background-color: #2563eb;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+/* Playback bar */
+.playback-bar {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #1e293b transparent transparent transparent;
+    -fx-border-width: 1;
+}
+.album-art {
+    -fx-fill: #1e293b;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 10, 0, 0, 4);
+}
+.album-art-icon {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 24px;
+}
+.song-title-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #f8fafc;
+}
+.song-artist-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #94a3b8;
+}
+
+.control-small-btn {
+    -fx-font-size: 18px;
+    -fx-background-color: transparent;
+    -fx-text-fill: #94a3b8;
+    -fx-padding: 8;
+    -fx-cursor: hand;
+}
+.control-small-btn:hover {
+    -fx-text-fill: #f8fafc;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+.play-btn {
+    -fx-font-size: 22px;
+    -fx-background-color: #f8fafc;
+    -fx-text-fill: #0f172a;
+    -fx-padding: 12 16;
+    -fx-background-radius: 50em;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(255,255,255,0.2), 10, 0, 0, 4);
+}
+.play-btn:hover {
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+/* TableView Card Styles */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-control-inner-background-alt: transparent;
+    -fx-border-color: transparent;
+    -fx-table-cell-border-color: transparent;
+    -fx-table-header-border-color: transparent;
+    -fx-padding: 0;
+}
+.table-view .column-header-background {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #1e293b transparent;
+    -fx-border-width: 1;
+}
+.table-view .column-header, .table-view .filler, .table-view .corner {
+    -fx-background-color: transparent;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #94a3b8;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+.table-cell {
+    -fx-border-color: transparent;
+}
+.table-row-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #94a3b8;
+    -fx-cell-size: 60px;
+    -fx-border-color: transparent;
+    -fx-padding: 5 10;
+}
+.table-row-cell:filled {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 12;
+    -fx-background-insets: 4 0;
+}
+.table-row-cell:filled:hover {
+    -fx-background-color: #334155;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 4);
+}
+.table-row-cell:filled:selected, .table-row-cell:filled:selected:focused {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: #ffffff;
+    -fx-effect: dropshadow(three-pass-box, rgba(59,130,246,0.4), 10, 0, 0, 4);
+}
+.playing-row {
+    -fx-background-color: #2563eb !important;
+    -fx-text-fill: #ffffff !important;
+}
+
+/* Sidebar and Buttons */
+.icon-btn, .close-btn, .queue-toggle-btn {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 14px;
+}
+.icon-btn:hover, .close-btn:hover, .queue-toggle-btn:hover {
+    -fx-text-fill: #f8fafc;
+    -fx-scale-x: 1.2;
+    -fx-scale-y: 1.2;
+}
+.queue-toggle-btn {
+    -fx-font-size: 18px;
+}
+.queue-toggle-btn:hover {
+    -fx-text-fill: #3b82f6;
+    -fx-scale-x: 1.0;
+    -fx-scale-y: 1.0;
+}
+.toggle-button.control-small-btn:selected {
+    -fx-text-fill: #3b82f6;
+}
+.header-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #94a3b8;
+    -fx-padding: 0 0 10 10;
+    -fx-letter-spacing: 1.5;
+}
+.header-title-label {
+    -fx-font-size: 32px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #f8fafc;
+}
+
+/* Default safe sliders */
+.progress-slider, .volume-slider {
+    -fx-base: #0f172a;
+    -fx-control-inner-background: #1e293b;
+    -fx-accent: #3b82f6;
+}
+
+/* Sidebars */
+.sidebar {
+    -fx-background-color: #0f172a;
+}
+.sidebar-right {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 16 0 0 16;
+}
+
+.nav-list {
+    -fx-background-color: transparent;
+}
+.nav-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #94a3b8;
+    -fx-font-weight: bold;
+    -fx-padding: 12 15;
+    -fx-font-size: 14px;
+}
+.nav-list .list-cell:filled:hover {
+    -fx-text-fill: #f8fafc;
+}
+.nav-list .list-cell:filled:selected {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: #f8fafc;
+    -fx-border-color: transparent transparent transparent #3b82f6;
+    -fx-border-width: 0 0 0 4;
+    -fx-background-radius: 6;
+}
+
+/* Queue List */
+.queue-list {
+    -fx-background-color: transparent;
+}
+.queue-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #94a3b8;
+    -fx-padding: 8 5;
+    -fx-border-color: transparent;
+}
+.queue-list .list-cell:filled:hover {
+    -fx-background-color: #334155;
+    -fx-background-radius: 6;
+}
+
+/* Scrollbars */
+.scroll-bar:horizontal, .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+.scroll-bar:horizontal .track, .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.scroll-bar:horizontal .thumb, .scroll-bar:vertical .thumb {
+    -fx-background-color: #334155;
+    -fx-background-radius: 5em;
+}
+.scroll-bar:horizontal .thumb:hover, .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #94a3b8;
+}
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+.menu-bar {
+    -fx-background-color: #0f172a;
+}
+.menu-bar .label {
+    -fx-text-fill: #94a3b8;
+}
